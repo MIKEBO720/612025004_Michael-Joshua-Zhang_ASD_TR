@@ -1,0 +1,14 @@
+# Hasil kompilasi
+*.exe
+*.o
+*.obj
+*.out
+
+# Data pribadi dan file sementara
+data/akun.txt
+data/paket.txt
+data/siagaposko.lock
+data/*.tmp
+
+# File editor
+.vscode/

@@ -1,0 +1,8 @@
+TR ASD
+cd /d "C:\Users\ASUS\Downloads\TR ASD"
+
+
+gcc -std=c11 -Wall -Wextra -Wpedantic -Iinclude src\main.c src\akun.c src\io.c src\paket.c src\struktur.c src\graph.c src\sistem.c -o SiagaPosko.exe
+
+
+SiagaPosko.exe
